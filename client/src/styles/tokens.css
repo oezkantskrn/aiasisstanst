@@ -1,0 +1,60 @@
+:root {
+  /* Warm Editorial Surfaces */
+  --bg-canvas: #F7F5F0;
+  --bg-sidebar: #EFECE5;
+  --bg-surface: #FFFFFF;
+  --bg-surface-muted: #F3F0E9;
+  --bg-surface-hover: #ECE8DF;
+
+  /* Rich Charcoal Inks */
+  --ink-primary: #141413;
+  --ink-secondary: #53504B;
+  --ink-muted: #7C7871;
+  --ink-inverse: #FAF9F6;
+
+  /* Hairlines & Borders */
+  --border-subtle: rgba(20, 20, 19, 0.08);
+  --border-default: rgba(20, 20, 19, 0.14);
+  --border-strong: rgba(20, 20, 19, 0.24);
+
+  /* Brand Palette: Botanical Forest Teal + Terracotta */
+  --brand: #0F5C52;
+  --brand-hover: #0B473F;
+  --brand-soft: #E5F0EE;
+  --brand-soft-border: rgba(15, 92, 82, 0.22);
+
+  --accent: #C95432;
+  --accent-hover: #AE4527;
+  --accent-soft: #FBECE7;
+
+  /* Semantic States */
+  --success: #1C6E4A;
+  --success-soft: #E7F4ED;
+  --warning: #9A5B0B;
+  --warning-soft: #FCF3E3;
+  --danger: #B4322B;
+  --danger-soft: #FCECEB;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(20, 20, 19, 0.04);
+  --shadow-sm: 0 2px 8px rgba(20, 20, 19, 0.05), 0 1px 2px rgba(20, 20, 19, 0.03);
+  --shadow-md: 0 10px 30px rgba(20, 20, 19, 0.08), 0 2px 6px rgba(20, 20, 19, 0.04);
+  --shadow-lg: 0 24px 60px rgba(20, 20, 19, 0.14);
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 9px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --sidebar-width: 248px;
+  --transition: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
